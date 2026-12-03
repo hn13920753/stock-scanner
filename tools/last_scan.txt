@@ -1,28 +1,28 @@
+$6146.TW: No data found, symbol may be delisted
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 8358.TW"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6005.TWO"}}}
 $8358.TW: No data found, symbol may be delisted
 $6005.TWO: No data found, symbol may be delisted
-$6146.TW: No data found, symbol may be delisted
-$6213.TWO: No data found, symbol may be delisted
 $7769.TWO: No data found, symbol may be delisted
-$1815.TW: No data found, symbol may be delisted
-$6803.TW: No data found, symbol may be delisted
+$6213.TWO: No data found, symbol may be delisted
 $4977.TWO: No data found, symbol may be delisted
-$3491.TW: No data found, symbol may be delisted
-$8021.TWO: No data found, symbol may be delisted
-$4772.TW: No data found, symbol may be delisted
+$1815.TW: No data found, symbol may be delisted
 $4506.TW: No data found, symbol may be delisted
+$6803.TW: No data found, symbol may be delisted
+$8021.TWO: No data found, symbol may be delisted
+$3491.TW: No data found, symbol may be delisted
+$4772.TW: No data found, symbol may be delisted
 
 12 Failed downloads:
-['8358.TW', '6005.TWO', '6146.TW', '6213.TWO', '7769.TWO', '1815.TW', '6803.TW', '4977.TWO', '3491.TW', '8021.TWO', '4772.TW', '4506.TW']: No data found, symbol may be delisted
+['6146.TW', '8358.TW', '6005.TWO', '7769.TWO', '6213.TWO', '4977.TWO', '1815.TW', '4506.TW', '6803.TW', '8021.TWO', '3491.TW', '4772.TW']: No data found, symbol may be delisted
 $1815.TW: No data found, symbol may be delisted
 $8358.TW: No data found, symbol may be delisted
 $4772.TW: No data found, symbol may be delisted
-$3491.TW: No data found, symbol may be delisted
 $6146.TW: No data found, symbol may be delisted
-$4506.TW: No data found, symbol may be delisted
+$3491.TW: No data found, symbol may be delisted
 $6803.TW: No data found, symbol may be delisted
-產業：⭐ 主動交易觀察池・股票87　共 87 檔　抓資料 6 秒・分析 24 秒
+$4506.TW: No data found, symbol may be delisted
+產業：⭐ 主動交易觀察池・股票87　共 87 檔　抓資料 7 秒・分析 24 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 42043.08984375, 'ma20': 40521.546484375, 'ma60': 44817.14661458333, 'date': '2026-12-03'}
 可進場 28・等待 59・不可進場 0・資料失敗 0
 
@@ -300,7 +300,7 @@ $1815.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：AI 產業　共 40 檔　抓資料 2 秒・分析 12 秒
+產業：AI 產業　共 40 檔　抓資料 2 秒・分析 11 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 42043.08984375, 'ma20': 40521.546484375, 'ma60': 44817.14661458333, 'date': '2026-12-03'}
 可進場 18・等待 22・不可進場 0・資料失敗 0
 
@@ -441,11 +441,11 @@ $1815.TW: No data found, symbol may be delisted
 == 可進場 ==
 #1 8046 南電 買 787.0 停利 871.0 停損 629.0 風報比 0.49 勝率 43.58974358974359 樣本 39 符合度 70% 數量 253
 #2 3037 欣興 買 826.0 停利 914.0 停損 660.0 風報比 0.49 勝率 41.86046511627907 樣本 43 符合度 65% 數量 241
-#3 6274 台燿 買 862.0 停利 954.0 停損 689.0 風報比 0.49 勝率 38.63636363636363 樣本 44 符合度 75% 數量 231$00888.TW: No data found, symbol may be delisted
-$00928.TW: No data found, symbol may be delisted
+#3 6274 台燿 買 862.0 停利 954.0 停損 689.0 風報比 0.49 勝率 38.63636363636363 樣本 44 符合度 75% 數量 231$00928.TW: No data found, symbol may be delisted
+$00888.TW: No data found, symbol may be delisted
 
 2 Failed downloads:
-['00888.TW', '00928.TW']: No data found, symbol may be delisted
+['00928.TW', '00888.TW']: No data found, symbol may be delisted
 $00888.TW: No data found, symbol may be delisted
 $00928.TW: No data found, symbol may be delisted
 
@@ -495,7 +495,7 @@ $00928.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：ETF・台股　共 86 檔　抓資料 3 秒・分析 11 秒
+產業：ETF・台股　共 86 檔　抓資料 4 秒・分析 11 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 42043.08984375, 'ma20': 40521.546484375, 'ma60': 44817.14661458333, 'date': '2026-12-03'}
 可進場 44・等待 42・不可進場 0・資料失敗 0
 
@@ -570,13 +570,13 @@ $00928.TW: No data found, symbol may be delisted
 00406A 主動中信台灣收益 可進場（回檔布局） Yahoo Finance（00406A.TW）   118 根 2026-06-11～2026-12-03 收 7.21  ｜停損距離 3.43 倍 ATR；族群強弱：ETF 不適用
 00982A 主動群益台灣強棒 可進場（回檔布局） Yahoo Finance（00982A.TW）   375 根 2025-05-22～2026-12-03 收 18.00  ｜停損距離 3.21 倍 ATR；族群強弱：ETF 不適用
 00992A 主動群益科技創新 可進場（回檔布局） Yahoo Finance（00992A.TW）   223 根 2025-12-30～2026-12-03 收 14.19  ｜停損距離 3.07 倍 ATR；族群強弱：ETF 不適用$00955.TW: No data found, symbol may be delisted
-$009823.TW: No data found, symbol may be delisted
 $009815.TW: No data found, symbol may be delisted
+$009823.TW: No data found, symbol may be delisted
 
 3 Failed downloads:
-['00955.TW', '009823.TW', '009815.TW']: No data found, symbol may be delisted
-$009815.TW: No data found, symbol may be delisted
+['00955.TW', '009815.TW', '009823.TW']: No data found, symbol may be delisted
 $00955.TW: No data found, symbol may be delisted
+$009815.TW: No data found, symbol may be delisted
 $009823.TW: No data found, symbol may be delisted
 $00409A.TWO: No data found, symbol may be delisted
 $009828.TWO: No data found, symbol may be delisted
@@ -631,7 +631,7 @@ $009828.TWO: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：ETF・國際　共 30 檔　抓資料 15 秒・分析 3 秒
+產業：ETF・國際　共 30 檔　抓資料 14 秒・分析 3 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 42043.08984375, 'ma20': 40521.546484375, 'ma60': 44817.14661458333, 'date': '2026-12-03'}
 可進場 11・等待 16・不可進場 1・資料失敗 2
 
