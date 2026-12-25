@@ -1,52 +1,52 @@
-$009815.TW: No data found, symbol may be delisted
-$7769.TWO: No data found, symbol may be delisted
-$4506.TW: No data found, symbol may be delisted
-$6146.TW: No data found, symbol may be delisted
-$4772.TW: No data found, symbol may be delisted
-$00955.TW: No data found, symbol may be delisted
-$3491.TW: No data found, symbol may be delisted
-$6213.TWO: No data found, symbol may be delisted
-$00928.TW: No data found, symbol may be delisted
-$4977.TWO: No data found, symbol may be delisted
 $8358.TW: No data found, symbol may be delisted
-$1815.TW: No data found, symbol may be delisted
-$8021.TWO: No data found, symbol may be delisted
-$009823.TW: No data found, symbol may be delisted
-$6005.TWO: No data found, symbol may be delisted
-$6803.TW: No data found, symbol may be delisted
+$3491.TW: No data found, symbol may be delisted
+$4977.TWO: No data found, symbol may be delisted
+$6146.TW: No data found, symbol may be delisted
 $00888.TW: No data found, symbol may be delisted
+$8021.TWO: No data found, symbol may be delisted
+$6213.TWO: No data found, symbol may be delisted
+$6005.TWO: No data found, symbol may be delisted
+$4506.TW: No data found, symbol may be delisted
+$4772.TW: No data found, symbol may be delisted
+$7769.TWO: No data found, symbol may be delisted
+$00928.TW: No data found, symbol may be delisted
+$009815.TW: No data found, symbol may be delisted
+$6803.TW: No data found, symbol may be delisted
+$1815.TW: No data found, symbol may be delisted
+$009823.TW: No data found, symbol may be delisted
+$00955.TW: No data found, symbol may be delisted
 
 17 Failed downloads:
-['009815.TW', '7769.TWO', '4506.TW', '6146.TW', '4772.TW', '00955.TW', '3491.TW', '6213.TWO', '00928.TW', '4977.TWO', '8358.TW', '1815.TW', '8021.TWO', '009823.TW', '6005.TWO', '6803.TW', '00888.TW']: No data found, symbol may be delisted
+['8358.TW', '3491.TW', '4977.TWO', '6146.TW', '00888.TW', '8021.TWO', '6213.TWO', '6005.TWO', '4506.TW', '4772.TW', '7769.TWO', '00928.TW', '009815.TW', '6803.TW', '1815.TW', '009823.TW', '00955.TW']: No data found, symbol may be delisted
 $1815.TW: No data found, symbol may be delisted
 $8358.TW: No data found, symbol may be delisted
 $4772.TW: No data found, symbol may be delisted
 $3491.TW: No data found, symbol may be delisted
-$00888.TW: No data found, symbol may be delisted
-$6803.TW: No data found, symbol may be delisted
 $6146.TW: No data found, symbol may be delisted
+$6803.TW: No data found, symbol may be delisted
 $4506.TW: No data found, symbol may be delisted
+$00888.TW: No data found, symbol may be delisted
 $00928.TW: No data found, symbol may be delisted
 $009823.TW: No data found, symbol may be delisted
-$009815.TW: No data found, symbol may be delisted
 $00955.TW: No data found, symbol may be delisted
+$009815.TW: No data found, symbol may be delisted
 積極組紙上交易：新增 0 筆；累計 120 筆（待進場 3・持有中 16・已出場 55・未成交 46）；已出場平均 -3.63%
-2026-12-24 執行・資料日期 2026-12-24・掃描 221 檔・新增訊號 2 筆
+2026-12-25 執行・資料日期 2026-12-24・掃描 221 檔・新增訊號 0 筆
 累計 4360 筆：待進場 127・持有中 1899・已出場 2303・未成交 31
 已出場：先到停利 58%・停損 42%・平均淨報酬 -2.66%
-             訊號日      代號        名稱      產業      子類   訊號收盤   計畫停損  計畫停利3%   風報比  回測樣本 回測勝率%  符合度%            買點         型態  大盤   狀態  進場日  進場價  停利價  出場日  出場價   結果  淨報酬%  持有天數  最大不利%  最大有利%  更新日      計畫進場價 掛單                                                                              過濾                 引擎版本  淨利目標%  最長持有天
-4345  2026-12-24  00993A    主動安聯台灣  ETF・台股     主動式   8.62   6.89    9.52  0.49     1   NaN    56  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   8.620000  否                                             停損距離 2.76 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4346  2026-12-24  00404A  主動聯博動能50  ETF・台股     主動式   7.34   5.87    8.11  0.49     0   NaN    39  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   7.340000  否                                             停損距離 4.52 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4347  2026-12-24  00995A  主動中信台灣卓越  ETF・台股     主動式  11.10   8.88   12.26  0.49     2   NaN    44  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  11.100000  否                                             停損距離 2.89 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4348  2026-12-24  00996A  主動兆豐台灣豐收  ETF・台股     主動式   8.65   6.91    9.56  0.49     1   NaN    50  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   8.650000  否                                             停損距離 2.90 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4349  2026-12-24  00401A  主動摩根台灣鑫收  ETF・台股     主動式  10.85   8.68   11.99  0.49     0   NaN    39  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  10.850000  否                                             停損距離 5.15 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4350  2026-12-24  00987A  主動台新優勢成長  ETF・台股     主動式  10.56   8.44   11.67  0.49     1   NaN    39  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  10.560000  否                                             停損距離 2.67 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4351  2026-12-24  00410A  主動永豐科技趨勢  ETF・台股     主動式   9.20   7.35   10.16  0.49     0   NaN    44  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   9.200000  否                                             停損距離 3.20 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4352  2026-12-24  00408A  主動第一金優股息  ETF・台股     主動式   6.82   5.45    7.54  0.49     0   NaN    39  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   6.820000  否                                             停損距離 3.63 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4353  2026-12-24  00997A  主動群益美國增長  ETF・國際     主動式   9.44   7.55   10.43  0.49     1   NaN    56  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   9.440000  否                                             停損距離 7.18 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4354  2026-12-24   00830   國泰費城半導體  ETF・國際  半導體／科技  71.75  57.40   79.25  0.49    31  51.6    60  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  71.750000  否                                             停損距離 5.10 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4355  2026-12-24   00735    國泰臺韓科技  ETF・國際  半導體／科技  80.70  64.55   89.15  0.49    16  56.2    44  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  80.699997  否                                             停損距離 4.37 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4356  2026-12-24  009821  野村稀土關鍵資源  ETF・國際    產業主題  11.01   8.80   12.16  0.49     0   NaN    50  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  11.010000  否                                             停損距離 7.86 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4357  2026-12-24   00909  國泰數位支付服務  ETF・國際    產業主題  29.37  23.49   32.44  0.49    22  63.6    50  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  29.370001  否                                             停損距離 5.10 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4358  2026-12-24   00921   兆豐龍頭等權重  ETF・台股  市值型／綜合  19.80  18.04   21.87  1.08     5  None    61     突破收盤買（積極）  低檔連2日大量突破  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  19.799999  否  停損距離 3.06 倍 ATR；加權指數空頭；族群強弱：ETF 不適用；早期空轉多買點；加權指數空頭（收盤 < MA20 < MA60），股數減半【測試中】  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
-4359  2026-12-24   00939  統一台灣高息動能  ETF・台股  高股息／收益  20.44  19.17   22.58  1.52     7  None    61     突破收盤買（積極）  低檔連2日大量突破  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  20.440001  否  停損距離 2.39 倍 ATR；加權指數空頭；族群強弱：ETF 不適用；早期空轉多買點；加權指數空頭（收盤 < MA20 < MA60），股數減半【測試中】  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+             訊號日      代號        名稱      產業      子類   訊號收盤   計畫停損  計畫停利3%   風報比  回測樣本  回測勝率%  符合度%            買點         型態  大盤   狀態  進場日  進場價  停利價  出場日  出場價   結果  淨報酬%  持有天數  最大不利%  最大有利%  更新日      計畫進場價 掛單                                                                              過濾                 引擎版本  淨利目標%  最長持有天
+4345  2026-12-24  00993A    主動安聯台灣  ETF・台股     主動式   8.62   6.89    9.52  0.49     1    NaN    56  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   8.620000  否                                             停損距離 2.76 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4346  2026-12-24  00404A  主動聯博動能50  ETF・台股     主動式   7.34   5.87    8.11  0.49     0    NaN    39  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   7.340000  否                                             停損距離 4.52 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4347  2026-12-24  00995A  主動中信台灣卓越  ETF・台股     主動式  11.10   8.88   12.26  0.49     2    NaN    44  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  11.100000  否                                             停損距離 2.89 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4348  2026-12-24  00996A  主動兆豐台灣豐收  ETF・台股     主動式   8.65   6.91    9.56  0.49     1    NaN    50  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   8.650000  否                                             停損距離 2.90 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4349  2026-12-24  00401A  主動摩根台灣鑫收  ETF・台股     主動式  10.85   8.68   11.99  0.49     0    NaN    39  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  10.850000  否                                             停損距離 5.15 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4350  2026-12-24  00987A  主動台新優勢成長  ETF・台股     主動式  10.56   8.44   11.67  0.49     1    NaN    39  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  10.560000  否                                             停損距離 2.67 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4351  2026-12-24  00410A  主動永豐科技趨勢  ETF・台股     主動式   9.20   7.35   10.16  0.49     0    NaN    44  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   9.200000  否                                             停損距離 3.20 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4352  2026-12-24  00408A  主動第一金優股息  ETF・台股     主動式   6.82   5.45    7.54  0.49     0    NaN    39  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   6.820000  否                                             停損距離 3.63 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4353  2026-12-24  00997A  主動群益美國增長  ETF・國際     主動式   9.44   7.55   10.43  0.49     1    NaN    56  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN   9.440000  否                                             停損距離 7.18 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4354  2026-12-24   00830   國泰費城半導體  ETF・國際  半導體／科技  71.75  57.40   79.25  0.49    31   51.6    60  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  71.750000  否                                             停損距離 5.10 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4355  2026-12-24   00735    國泰臺韓科技  ETF・國際  半導體／科技  80.70  64.55   89.15  0.49    16   56.2    44  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  80.699997  否                                             停損距離 4.37 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4356  2026-12-24  009821  野村稀土關鍵資源  ETF・國際    產業主題  11.01   8.80   12.16  0.49     0    NaN    50  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  11.010000  否                                             停損距離 7.86 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4357  2026-12-24   00909  國泰數位支付服務  ETF・國際    產業主題  29.37  23.49   32.44  0.49    22   63.6    50  回檔布局買（跌 20%）        NaN  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  29.370001  否                                             停損距離 5.10 倍 ATR；加權指數空頭；族群強弱：ETF 不適用  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4358  2026-12-24   00921   兆豐龍頭等權重  ETF・台股  市值型／綜合  19.80  18.04   21.87  1.08     5    NaN    61     突破收盤買（積極）  低檔連2日大量突破  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  19.799999  否  停損距離 3.06 倍 ATR；加權指數空頭；族群強弱：ETF 不適用；早期空轉多買點；加權指數空頭（收盤 < MA20 < MA60），股數減半【測試中】  V1.5（量化門檻 V0.5・測試中）   10.0   60.0
+4359  2026-12-24   00939  統一台灣高息動能  ETF・台股  高股息／收益  20.44  19.17   22.58  1.52     7    NaN    61     突破收盤買（積極）  低檔連2日大量突破  空頭  待進場  NaN  NaN  NaN  NaN  NaN  NaN   NaN   NaN    NaN    NaN  NaN  20.440001  否  停損距離 2.39 倍 ATR；加權指數空頭；族群強弱：ETF 不適用；早期空轉多買點；加權指數空頭（收盤 < MA20 < MA60），股數減半【測試中】  V1.5（量化門檻 V0.5・測試中）   10.0   60.0

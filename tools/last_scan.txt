@@ -1,26 +1,26 @@
-$4977.TWO: No data found, symbol may be delisted
-$4506.TW: No data found, symbol may be delisted
-$8021.TWO: No data found, symbol may be delisted
 $8358.TW: No data found, symbol may be delisted
-$6146.TW: No data found, symbol may be delisted
-$3491.TW: No data found, symbol may be delisted
+$8021.TWO: No data found, symbol may be delisted
+$1815.TW: No data found, symbol may be delisted
+$4506.TW: No data found, symbol may be delisted
+$6803.TW: No data found, symbol may be delisted
+$4977.TWO: No data found, symbol may be delisted
+$7769.TWO: No data found, symbol may be delisted
 $6005.TWO: No data found, symbol may be delisted
 $4772.TW: No data found, symbol may be delisted
-$1815.TW: No data found, symbol may be delisted
+$6146.TW: No data found, symbol may be delisted
+$3491.TW: No data found, symbol may be delisted
 $6213.TWO: No data found, symbol may be delisted
-$6803.TW: No data found, symbol may be delisted
-$7769.TWO: No data found, symbol may be delisted
 
 12 Failed downloads:
-['4977.TWO', '4506.TW', '8021.TWO', '8358.TW', '6146.TW', '3491.TW', '6005.TWO', '4772.TW', '1815.TW', '6213.TWO', '6803.TW', '7769.TWO']: No data found, symbol may be delisted
+['8358.TW', '8021.TWO', '1815.TW', '4506.TW', '6803.TW', '4977.TWO', '7769.TWO', '6005.TWO', '4772.TW', '6146.TW', '3491.TW', '6213.TWO']: No data found, symbol may be delisted
 $1815.TW: No data found, symbol may be delisted
-$4772.TW: No data found, symbol may be delisted
 $8358.TW: No data found, symbol may be delisted
+$4772.TW: No data found, symbol may be delisted
 $3491.TW: No data found, symbol may be delisted
 $6146.TW: No data found, symbol may be delisted
-$4506.TW: No data found, symbol may be delisted
 $6803.TW: No data found, symbol may be delisted
-產業：⭐ 主動交易觀察池・股票87　共 87 檔　抓資料 8 秒・分析 24 秒
+$4506.TW: No data found, symbol may be delisted
+產業：⭐ 主動交易觀察池・股票87　共 87 檔　抓資料 8 秒・分析 26 秒
 大盤：{'state': '空頭', 'score': 0.0, 'close': 38040.01953125, 'ma20': 38930.8904296875, 'ma60': 42644.989973958334, 'date': '2026-12-24'}
 可進場 38・等待 43・不可進場 6・資料失敗 0
 
@@ -156,7 +156,7 @@ $6803.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：⭐ 主動交易觀察池・ETF20已核碼　共 20 檔　抓資料 1 秒・分析 3 秒
+產業：⭐ 主動交易觀察池・ETF20已核碼　共 20 檔　抓資料 1 秒・分析 4 秒
 大盤：{'state': '空頭', 'score': 0.0, 'close': 38040.01953125, 'ma20': 38930.8904296875, 'ma60': 42644.989973958334, 'date': '2026-12-24'}
 可進場 16・等待 4・不可進場 0・資料失敗 0
 
@@ -292,7 +292,7 @@ $1815.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：AI 產業　共 40 檔　抓資料 2 秒・分析 11 秒
+產業：AI 產業　共 40 檔　抓資料 2 秒・分析 12 秒
 大盤：{'state': '空頭', 'score': 0.0, 'close': 38040.01953125, 'ma20': 38930.8904296875, 'ma60': 42644.989973958334, 'date': '2026-12-24'}
 可進場 26・等待 11・不可進場 3・資料失敗 0
 
@@ -345,7 +345,7 @@ $1815.TW: No data found, symbol may be delisted
 #4 6442 光聖 買 893.0 停利 989.0 停損 714.0 風報比 0.49 勝率 62.06896551724138 樣本 29 符合度 39% 數量 223
 #5 6223 旺矽 買 2955.0 停利 3270.0 停損 2360.0 風報比 0.49 勝率 60.526315789473685 樣本 38 符合度 35% 數量 67
 #6 3665 貿聯-KY 買 1150.0 停利 1275.0 停損 920.0 風報比 0.49 勝率 60.0 樣本 35 符合度 40% 數量 173
-#7 6805 富世達 買 1200.0 停利 1330.0 停損 960.0 風報比 0.49 勝率 59.25925925925925 樣本 27 符合度 39% 數量 166
+#7 6805 富世達 買 1200.0 停利 1330.0 停損 960.0 風報比 0.49 勝率 59.25925925925925 樣本 27 符合度 33% 數量 166
 #8 3363 上詮 買 218.0 停利 241.5 停損 174.0 風報比 0.48 勝率 58.82352941176471 樣本 34 符合度 45% 數量 916
 #9 3583 辛耘 買 343.0 停利 380.0 停損 274.0 風報比 0.49 勝率 57.57575757575758 樣本 33 符合度 40% 數量 582
 #10 3324 雙鴻 買 795.0 停利 880.0 停損 636.0 風報比 0.49 勝率 56.25 樣本 48 符合度 65% 數量 251
@@ -421,13 +421,13 @@ $1815.TW: No data found, symbol may be delisted
 可進場 6・等待 0・不可進場 0・資料失敗 0
 
 == 每檔資料 ==
-  2383 台光電      可進場（回檔布局） Yahoo Finance（2383.TW）     2427 根 2016-12-26～2026-12-24 收 3250.00  ｜停損距離 1.88 倍 ATR；加權指數空頭；PCB／銅箔基板 近 20 日比大盤 -28.2 個百分點$00888.TW: No data found, symbol may be delisted
-$00928.TW: No data found, symbol may be delisted
+  2383 台光電      可進場（回檔布局） Yahoo Finance（2383.TW）     2427 根 2016-12-26～2026-12-24 收 3250.00  ｜停損距離 1.88 倍 ATR；加權指數空頭；PCB／銅箔基板 近 20 日比大盤 -28.2 個百分點$00928.TW: No data found, symbol may be delisted
+$00888.TW: No data found, symbol may be delisted
 
 2 Failed downloads:
-['00888.TW', '00928.TW']: No data found, symbol may be delisted
-$00888.TW: No data found, symbol may be delisted
+['00928.TW', '00888.TW']: No data found, symbol may be delisted
 $00928.TW: No data found, symbol may be delisted
+$00888.TW: No data found, symbol may be delisted
 
   6274 台燿       可進場（回檔布局） Yahoo Finance（6274.TWO）    2421 根 2016-12-26～2026-12-24 收 520.00  ｜停損距離 1.55 倍 ATR；加權指數空頭；PCB／銅箔基板 近 20 日比大盤 -22.8 個百分點
   2368 金像電      可進場（回檔布局） Yahoo Finance（2368.TW）     2421 根 2016-12-26～2026-12-24 收 612.00  ｜停損距離 1.67 倍 ATR；加權指數空頭；PCB／銅箔基板 近 20 日比大盤 -21.7 個百分點
@@ -485,7 +485,7 @@ $00928.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：ETF・台股　共 86 檔　抓資料 6 秒・分析 11 秒
+產業：ETF・台股　共 86 檔　抓資料 5 秒・分析 13 秒
 大盤：{'state': '空頭', 'score': 0.0, 'close': 38040.01953125, 'ma20': 38930.8904296875, 'ma60': 42644.989973958334, 'date': '2026-12-24'}
 可進場 69・等待 17・不可進場 0・資料失敗 0
 
@@ -596,9 +596,9 @@ $009823.TW: No data found, symbol may be delisted
 
 3 Failed downloads:
 ['009815.TW', '00955.TW', '009823.TW']: No data found, symbol may be delisted
-$009823.TW: No data found, symbol may be delisted
-$009815.TW: No data found, symbol may be delisted
 $00955.TW: No data found, symbol may be delisted
+$009815.TW: No data found, symbol may be delisted
+$009823.TW: No data found, symbol may be delisted
 
 00934 中信成長高股息 收 26.079999923706055 觸發 26.11 差 +0.1%
 00900 富邦特選高股息30 收 16.670000076293945 觸發 16.69 差 +0.1%
@@ -619,7 +619,7 @@ $00955.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：ETF・國際　共 30 檔　抓資料 2 秒・分析 3 秒
+產業：ETF・國際　共 30 檔　抓資料 2 秒・分析 4 秒
 大盤：{'state': '空頭', 'score': 0.0, 'close': 38040.01953125, 'ma20': 38930.8904296875, 'ma60': 42644.989973958334, 'date': '2026-12-24'}
 可進場 7・等待 20・不可進場 1・資料失敗 2
 
