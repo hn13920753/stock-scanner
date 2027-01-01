@@ -1,26 +1,26 @@
-$3491.TW: No data found, symbol may be delisted
-$4506.TW: No data found, symbol may be delisted
-$8358.TW: No data found, symbol may be delisted
-$6803.TW: No data found, symbol may be delisted
-$6005.TWO: No data found, symbol may be delisted
-$8021.TWO: No data found, symbol may be delisted
-$4977.TWO: No data found, symbol may be delisted
 $6146.TW: No data found, symbol may be delisted
 $1815.TW: No data found, symbol may be delisted
-$4772.TW: No data found, symbol may be delisted
+$4506.TW: No data found, symbol may be delisted
+$6005.TWO: No data found, symbol may be delisted
+$8358.TW: No data found, symbol may be delisted
 $7769.TWO: No data found, symbol may be delisted
 $6213.TWO: No data found, symbol may be delisted
+$4772.TW: No data found, symbol may be delisted
+$4977.TWO: No data found, symbol may be delisted
+$3491.TW: No data found, symbol may be delisted
+$8021.TWO: No data found, symbol may be delisted
+$6803.TW: No data found, symbol may be delisted
 
 12 Failed downloads:
-['3491.TW', '4506.TW', '8358.TW', '6803.TW', '6005.TWO', '8021.TWO', '4977.TWO', '6146.TW', '1815.TW', '4772.TW', '7769.TWO', '6213.TWO']: No data found, symbol may be delisted
+['6146.TW', '1815.TW', '4506.TW', '6005.TWO', '8358.TW', '7769.TWO', '6213.TWO', '4772.TW', '4977.TWO', '3491.TW', '8021.TWO', '6803.TW']: No data found, symbol may be delisted
 $8358.TW: No data found, symbol may be delisted
 $1815.TW: No data found, symbol may be delisted
-$6146.TW: No data found, symbol may be delisted
-$3491.TW: No data found, symbol may be delisted
 $4772.TW: No data found, symbol may be delisted
-$4506.TW: No data found, symbol may be delisted
+$3491.TW: No data found, symbol may be delisted
+$6146.TW: No data found, symbol may be delisted
 $6803.TW: No data found, symbol may be delisted
-產業：⭐ 主動交易觀察池・股票87　共 87 檔　抓資料 7 秒・分析 24 秒
+$4506.TW: No data found, symbol may be delisted
+產業：⭐ 主動交易觀察池・股票87　共 87 檔　抓資料 5 秒・分析 24 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 38835.26953125, 'ma20': 38497.7044921875, 'ma60': 42014.234049479164, 'date': '2026-12-31'}
 可進場 36・等待 49・不可進場 2・資料失敗 0
 
@@ -121,8 +121,8 @@ $6803.TW: No data found, symbol may be delisted
 #5 6187 萬潤 買 625.0 停利 692.0 停損 500.0 風報比 0.49 勝率 54.054054054054056 樣本 37 符合度 50% 數量 319
 #6 3498 陽程 買 146.0 停利 162.0 停損 116.5 風報比 0.48 勝率 51.61290322580645 樣本 31 符合度 60% 數量 1367
 #7 2327 國巨 買 334.0 停利 370.0 停損 267.0 風報比 0.49 勝率 51.06382978723404 樣本 47 符合度 55% 數量 597
-#8 4772 台特化 買 173.5 停利 192.0 停損 138.5 風報比 0.48 勝率 50.0 樣本 14 符合度 56% 數量 1151
-#9 2383 台光電 買 3370.0 停利 3730.0 停損 2695.0 風報比 0.49 勝率 50.0 樣本 42 符合度 50% 數量 59
+#8 2383 台光電 買 3370.0 停利 3730.0 停損 2695.0 風報比 0.49 勝率 50.0 樣本 42 符合度 50% 數量 59
+#9 4772 台特化 買 173.5 停利 192.0 停損 138.5 風報比 0.48 勝率 50.0 樣本 14 符合度 50% 數量 1151
 #10 1815 富喬 買 86.19999694824219 停利 95.4 停損 68.9 風報比 0.49 勝率 48.148148148148145 樣本 27 符合度 39% 數量 2316
 
 == 等待中、最接近觸發 ==
@@ -156,7 +156,7 @@ $6803.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：⭐ 主動交易觀察池・ETF20已核碼　共 20 檔　抓資料 1 秒・分析 3 秒
+產業：⭐ 主動交易觀察池・ETF20已核碼　共 20 檔　抓資料 1 秒・分析 4 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 38835.26953125, 'ma20': 38497.7044921875, 'ma60': 42014.234049479164, 'date': '2026-12-31'}
 可進場 17・等待 3・不可進場 0・資料失敗 0
 
@@ -192,7 +192,7 @@ $1815.TW: No data found, symbol may be delisted
 #2 00662 富邦NASDAQ 買 23.40999984741211 停利 25.86 停損 18.72 風報比 0.49 勝率 63.63636363636363 樣本 11 符合度 67% 數量 8531
 #3 0050 元大台灣50 買 90.9000015258789 停利 100.4 停損 72.7 風報比 0.49 勝率 56.52173913043478 樣本 23 符合度 72% 數量 2197
 #4 00631L 元大台灣50正2 買 24.219999313354492 停利 26.75 停損 19.37 風報比 0.49 勝率 54.09836065573771 樣本 61 符合度 65% 數量 8245
-#5 0052 富邦科技 買 53.04999923706055 停利 58.6 停損 42.43 風報比 0.49 勝率 53.333333333333336 樣本 30 符合度 80% 數量 3764
+#5 0052 富邦科技 買 53.04999923706055 停利 58.6 停損 42.43 風報比 0.49 勝率 53.333333333333336 樣本 30 符合度 75% 數量 3764
 #6 006208 富邦台50 買 204.14999389648438 停利 225.45 停損 163.3 風報比 0.49 勝率 42.30769230769231 樣本 26 符合度 72% 數量 978
 #7 0056 元大高股息 買 45.459999084472656 停利 50.2 停損 36.36 風報比 0.49 勝率 38.46153846153847 樣本 13 符合度 56% 數量 4393
 #8 0051 元大中型100 買 116.44999694824219 停利 128.6 停損 93.15 風報比 0.49 勝率 36.84210526315789 樣本 19 符合度 78% 數量 1715
@@ -223,7 +223,7 @@ $1815.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：⭐ 自選股　共 23 檔　抓資料 3 秒・分析 6 秒
+產業：⭐ 自選股　共 23 檔　抓資料 2 秒・分析 7 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 38835.26953125, 'ma20': 38497.7044921875, 'ma60': 42014.234049479164, 'date': '2026-12-31'}
 可進場 14・等待 9・不可進場 0・資料失敗 0
 
@@ -294,7 +294,7 @@ $1815.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：AI 產業　共 40 檔　抓資料 2 秒・分析 11 秒
+產業：AI 產業　共 40 檔　抓資料 2 秒・分析 12 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 38835.26953125, 'ma20': 38497.7044921875, 'ma60': 42014.234049479164, 'date': '2026-12-31'}
 可進場 24・等待 15・不可進場 1・資料失敗 0
 
@@ -489,7 +489,7 @@ $00928.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：ETF・台股　共 86 檔　抓資料 3 秒・分析 11 秒
+產業：ETF・台股　共 86 檔　抓資料 3 秒・分析 12 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 38835.26953125, 'ma20': 38497.7044921875, 'ma60': 42014.234049479164, 'date': '2026-12-31'}
 可進場 67・等待 19・不可進場 0・資料失敗 0
 
@@ -569,15 +569,15 @@ $00928.TW: No data found, symbol may be delisted
 00407A 主動凱基台灣   可進場（回檔布局） Yahoo Finance（00407A.TW）   130 根 2026-06-24～2026-12-31 收 6.88  ｜停損距離 3.69 倍 ATR；族群強弱：ETF 不適用
 00999A 主動野村台灣高息 可進場（回檔布局） Yahoo Finance（00999A.TW）   165 根 2026-05-05～2026-12-31 收 8.10  ｜停損距離 4.87 倍 ATR；族群強弱：ETF 不適用
 00980A 主動野村臺灣優選 可進場（回檔布局） Yahoo Finance（00980A.TW）   408 根 2025-05-05～2026-12-31 收 16.81  ｜停損距離 3.84 倍 ATR；族群強弱：ETF 不適用
-00984A 主動安聯台灣高息 可進場（回檔布局） Yahoo Finance（00984A.TW）   359 根 2025-07-14～2026-12-31 收 11.93  ｜停損距離 5.31 倍 ATR；族群強弱：ETF 不適用$009823.TW: No data found, symbol may be delisted
+00984A 主動安聯台灣高息 可進場（回檔布局） Yahoo Finance（00984A.TW）   359 根 2025-07-14～2026-12-31 收 11.93  ｜停損距離 5.31 倍 ATR；族群強弱：ETF 不適用$009815.TW: No data found, symbol may be delisted
+$009823.TW: No data found, symbol may be delisted
 $00955.TW: No data found, symbol may be delisted
-$009815.TW: No data found, symbol may be delisted
 
 3 Failed downloads:
-['009823.TW', '00955.TW', '009815.TW']: No data found, symbol may be delisted
-$00955.TW: No data found, symbol may be delisted
+['009815.TW', '009823.TW', '00955.TW']: No data found, symbol may be delisted
 $009823.TW: No data found, symbol may be delisted
 $009815.TW: No data found, symbol may be delisted
+$00955.TW: No data found, symbol may be delisted
 
 00985A 主動野村台灣50 可進場（回檔布局） Yahoo Finance（00985A.TW）   352 根 2025-07-23～2026-12-31 收 16.89  ｜停損距離 4.33 倍 ATR；族群強弱：ETF 不適用
 00993A 主動安聯台灣   可進場（回檔布局） Yahoo Finance（00993A.TW）   219 根 2026-02-03～2026-12-31 收 8.91  ｜停損距離 3.39 倍 ATR；族群強弱：ETF 不適用
@@ -623,7 +623,7 @@ $009815.TW: No data found, symbol may be delisted
 
 ======================================================================
 
-產業：ETF・國際　共 30 檔　抓資料 2 秒・分析 3 秒
+產業：ETF・國際　共 30 檔　抓資料 1 秒・分析 3 秒
 大盤：{'state': '盤整', 'score': 0.5, 'close': 38835.26953125, 'ma20': 38497.7044921875, 'ma60': 42014.234049479164, 'date': '2026-12-31'}
 可進場 10・等待 20・不可進場 0・資料失敗 0
 
